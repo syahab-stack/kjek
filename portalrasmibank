@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <title>Portal Bank</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #f2f2f2;
+        }
+        .container {
+            width: 350px;
+            margin: 100px auto;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+        }
+        label {
+            display: block;
+            margin-top: 15px;
+        }
+        input, button {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+        }
+        button {
+            background: #007bff;
+            color: white;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Portal Maklumat Bank</h2>
+
+    <!-- FORM HANTAR KE PHP -->
+    <form action="simpan.php" method="POST">
+        <label>Nama Bank:</label>
+        <input type="text" name="bank" required>
+
+        <label>Jumlah Duit (RM):</label>
+        <input type="number" name="duit" required>
+
+        <button type="submit">Hantar</button>
+    </form>
+</div>
+
+</body>
+</html>
